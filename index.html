@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoffeeShop</title>
+  <!--------------------- connect css----------------- -->
+  <link rel="stylesheet" href="style.css">
+  <!------------------ Boxicons for icons from boxicons website------------- -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <!---------------------- Google fonts Link------------------------- -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&family=Baloo+Bhaijaan+2:wght@400..800&family=Bitcount+Prop+Single:wght@100..900&family=Dosis:wght@200..800&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+  </style>
+
+  <!------------- Font Awesome for star ratings showing in review page------------------- -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <!--------------------- link for footer section icons ---------------------------------->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <!------------------ -------------header section-------------------- ------------>
+  <header class="header">
+    <!-- Our logo is clickable link -->
+    <a href="#home" class="logo">Coffee <span>SHOP</span></a>
+    <!-- code from boxicons website for menu icon -->
+    <i class='bx bx-menu' id="menu-icon"></i>
+    <!-- sticky transparent navbar -->
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#coffees">Coffees</a>
+      <a href="#review">Reviews</a>
+      <a href="#contact">Contact</a>
+      <!-------- Cart Icon ---------->
+      <a href="#coffees" class="cart-icon">
+        <i class='bx bx-cart'></i>
+        <span class="cart-badge">0</span>
+      </a>
+
+    </nav>
+  </header>
+
+
+  <!------------------------------ Cart Modal ------------------------------>
+  <div id="cartModal" class="cart-modal">
+    <div class="cart-content">
+      <span id="closeCart" class="close-cart">&times;</span>
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <div class="cart-footer">
+        <p>Total: <span id="cartTotal">$0</span></p>
+        <button id="orderNow">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- --------------------------Home Section------------------------------ -->
+
+  <section class="home" id="home">
+    <!-- Carousel Background -->
+    <div class="home-carousel">
+      <div class="carousel-slides">
+        <div class="carousel-slide active">
+          <img src="assets/bg 1.jpg" alt="image 1">
+        </div>
+
+        <div class="carousel-slide">
+          <img src="assets/cup image.avif" alt="Coffee Cup avif image">
+        </div>
+
+        <div class="carousel-slide">
+          <img src="assets/restaurent image.avif" alt="restaurent image avif">
+        </div>
+
+        <div class="carousel-slide">
+          <img src="assets/carosal3.jpg" alt="Coffee Art">
+        </div>
+      </div>
+
+
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <span class="indicator active" data-slide="0"></span>
+        <span class="indicator" data-slide="1"></span>
+        <span class="indicator" data-slide="2"></span>
+        <span class="indicator" data-slide="3"></span>
+      </div>
+    </div>
+
+    <!-- Your Exact Original Home Content -->
+    <div class="home-content">
+      <h3>Welcome to our</h3>
+      <h1>Coffee <span>SHOP</span></h1>
+
+      <p>
+        Our <b>CoffeeSHOP</b>, every cup is crafted with passion — rich aromas, bold flavors, and moments of
+        warmth in every sip.
+        More than coffee, we serve comfort and connection.
+      </p>
+
+
+      <a href="#coffees" class="btn">☕ Order Now</a>
+    </div>
+  </section>
+  <main>
+
+    <!-- --------------------------About section------------------------------- -->
+    <section class="about" id="about">
+      <div class="about-container">
+
+        <!-- Centered Content -->
+        <div class="about-content">
+          <h2 class="heading">About <span>Us</span></h2>
+          <h3>Your Daily Dose of Happiness</h3>
+
+          <p>
+            Our <b>CoffeeSHOP</b>, we believe coffee is more than a drink — it’s a way to bring people together.
+            From handpicked beans to artisan roasting, every cup tells a story of passion, comfort, and
+            connection.
+          </p>
+
+          <!--------- Highlights --------->
+          <div class="about-highlights">
+            <div class="highlight">
+              <i class='bx bx-coffee'></i>
+              <h4>Quality Beans</h4>
+              <p>Sourced from the best farms, roasted with perfection.</p>
+            </div>
+
+            <div class="highlight">
+              <i class='bx bx-heart'></i>
+              <h4>Our Passion</h4>
+              <p>Every cup brewed with love, care, and craft.</p>
+            </div>
+
+            <div class="highlight">
+              <i class='bx bx-group'></i>
+              <h4>Community</h4>
+              <p>More than coffee — a place for people to connect.</p>
+            </div>
+
+            <div class="highlight">
+              <i class='bx bx-home-smile'></i>
+              <h4>Cozy Ambiance</h4>
+              <p>A warm space designed for comfort and relaxation.</p>
+            </div>
+          </div>
+
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- --------------------------- Coffees section --------------------------------- -->
+    <section class="coffees" id="coffees">
+      <div class="overlay"></div>
+
+      <h2 class="heading">Our Signature Coffees</h2>
+
+      <div class="coffees-container">
+
+        <div class="coffees-box">
+          <img src="assets/espresso-coffee1.png" alt="Espresso">
+          <div class="coffees-info">
+            <h4>Espresso</h4>
+            <p>Perfectly balanced with rich espresso, steamed milk & foam.</p>
+            <span class="price">$3.50</span>
+            <a href="#" class="add-to-cart"><i class='bx bx-coffee'></i></a>
+          </div>
+        </div>
+
+
+        <div class="coffees-box">
+          <img src="assets/cappuccino-coffee2.png" alt="Cappuccino">
+          <div class="coffees-info">
+            <h4>Cappuccino</h4>
+            <p>Pure, bold, and intense — the heart of every great coffee.</p>
+            <span class="price">$4.20</span>
+            <a href="#" class="add-to-cart"><i class='bx bx-coffee'></i></a>
+          </div>
+        </div>
+
+        <div class="coffees-box">
+          <img src="assets/latte-coffee3.png" alt="Latte">
+          <div class="coffees-info">
+            <h4>Latte</h4>
+            <p>Smooth and creamy, crafted for comfort in every sip.</p>
+            <span class="price">$4.00</span>
+            <a href="#" class="add-to-cart"><i class='bx bx-coffee'></i></a>
+          </div>
+        </div>
+
+        <div class="coffees-box">
+          <img src="assets/black_coffee-image4.png" alt="Black Coffee">
+          <div class="coffees-info">
+            <h4>Black</h4>
+            <p>Pure, bold, and authentic. Loved by those who enjoy life without filters.</p>
+            <span class="price">$2.80</span>
+            <a href="#" class="add-to-cart"><i class='bx bx-coffee'></i></a>
+          </div>
+        </div>
+
+        <div class="coffees-box">
+          <img src="assets/white-coffee-image-5.png" alt="White Coffee">
+          <div class="coffees-info">
+            <h4>White</h4>
+            <p>Light, creamy, and effortlessly smooth.</p>
+            <span class="price">$3.80</span>
+            <a href="#" class="add-to-cart"><i class='bx bx-coffee'></i></a>
+          </div>
+        </div>
+
+        <div class="coffees-box">
+          <img src="assets/flat_white_coffee-image6.png" alt="Flat White">
+          <div class="coffees-info">
+            <h4>Flat White</h4>
+            <p>Perfect for those who love a softer coffee experience.</p>
+            <span class="price">$4.50</span>
+            <a href="#" class="add-to-cart"><i class='bx bx-coffee'></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!------------------------- Review Section----------------------------------- -->
+    <section class="review" id="review">
+      <h2>Our Customer <span>Reviews</span></h2>
+
+      <div class="review-container">
+        <!------- Review 1 ------->
+        <div class="review-box">
+          <div class="review-header">
+            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sarah Johnson" class="reviewer-img">
+            <div class="reviewer-info">
+              <h3>Sarah Johnson</h3>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <span class="review-date">June 15, 2023</span>
+            </div>
+          </div>
+          <p class="review-text">"The Cappuccino here is absolutely divine! The atmosphere is so cozy and perfect
+            for getting some work done. The baristas are always friendly and remember my name."</p>
+          <div class="review-rating">
+            <span class="rating-value">5.0</span>
+            <span class="coffee-type">Cappuccino</span>
+          </div>
+        </div>
+
+        <!------ Review 2 ------->
+        <div class="review-box">
+          <div class="review-header">
+            <img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Michael Chen" class="reviewer-img">
+            <div class="reviewer-info">
+              <h3>Michael Chen</h3>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+              <span class="review-date">June 10, 2023</span>
+            </div>
+          </div>
+          <p class="review-text">"Best Espresso I've had in the city! The beans are always fresh and the brewing process
+            is clearly something they've mastered. I stop by every morning on my way to work."</p>
+          <div class="review-rating">
+            <span class="rating-value">4.5</span>
+            <span class="coffee-type">Espresso</span>
+          </div>
+        </div>
+
+        <!------ Review 3 ------>
+        <div class="review-box">
+          <div class="review-header">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Jessica Williams" class="reviewer-img">
+            <div class="reviewer-info">
+              <h3>Jessica Williams</h3>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <span class="review-date">June 5, 2023</span>
+            </div>
+          </div>
+          <p class="review-text">"I love studying here! The WiFi is fast, the coffee is excellent, and the background
+            music is always just right. The avocado toast is also a must-try - so delicious!"</p>
+          <div class="review-rating">
+            <span class="rating-value">5.0</span>
+            <span class="coffee-type">Black Coffee</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-------------------------------- contact us section ------------------------>
+    <section class="contact" id="contact">
+      <div class="contact-content">
+        <h2 class="heading">Contact <span>US</span></h2>
+        <p>We'd love to hear from you!</p>
+        <div class="form-container">
+          <form id="contactForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button class="button" type="submit">Submit</button>
+            <p id="formMessage"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-------------------- footer section ---------------------------->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h3>Social Media Links</h3>
+          <p>Our coffee roaster quality, sustainability, and the perfect cup.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3><strong>Quick Links</strong></h3>
+          <ul class="footer-links">
+            <li><a href="#">Coffee Blends</a></li>
+            <li><a href="#">Brewing Guides</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Wholesale</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact Us</h3>
+          <ul class="footer-links">
+            <li><i class="fa-solid fa-location-dot"></i>XYZ coffee lane, Saidpur Road, Rawalpindi</li>
+            <li><i class="fa-solid fa-phone"></i>1122334455</li>
+            <li><i class="fa-solid fa-envelope"></i>ourcoffee@gmail.com</li>
+            <li><i class="fa-solid fa-clock"></i>Mon-Sat: 10am - 1pm</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="copyright">
+        &copy; 2025 Our coffee Shop Roasters, All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- connect the javascript file -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
