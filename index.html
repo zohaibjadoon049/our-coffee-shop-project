@@ -38,6 +38,8 @@
       <a href="#coffees">Coffees</a>
       <a href="#review">Reviews</a>
       <a href="#contact">Contact</a>
+
+
       <!-------- Cart Icon ---------->
       <a href="#coffees" class="cart-icon">
         <i class='bx bx-cart'></i>
@@ -48,11 +50,13 @@
   </header>
 
 
-  <!------------------------------ Cart Modal ------------------------------>
+  <!------------------------------ Cart Modal for pop-up order coffee ------------------------------>
   <div id="cartModal" class="cart-modal">
     <div class="cart-content">
+      <!-- HTML entity to show "x -->
       <span id="closeCart" class="close-cart">&times;</span>
       <h2>Your Cart</h2>
+      <!-- add  cart items dynamically using js -->
       <ul id="cartItems"></ul>
       <div class="cart-footer">
         <p>Total: <span id="cartTotal">$0</span></p>
@@ -61,57 +65,57 @@
     </div>
   </div>
 
-
-
-  <!-- --------------------------Home Section------------------------------ -->
-
-  <section class="home" id="home">
-    <!-- Carousel Background -->
-    <div class="home-carousel">
-      <div class="carousel-slides">
-        <div class="carousel-slide active">
-          <img src="assets/bg 1.jpg" alt="image 1">
-        </div>
-
-        <div class="carousel-slide">
-          <img src="assets/cup image.avif" alt="Coffee Cup avif image">
-        </div>
-
-        <div class="carousel-slide">
-          <img src="assets/restaurent image.avif" alt="restaurent image avif">
-        </div>
-
-        <div class="carousel-slide">
-          <img src="assets/carosal3.jpg" alt="Coffee Art">
-        </div>
-      </div>
-
-
-      <!-- Indicators -->
-      <div class="carousel-indicators">
-        <span class="indicator active" data-slide="0"></span>
-        <span class="indicator" data-slide="1"></span>
-        <span class="indicator" data-slide="2"></span>
-        <span class="indicator" data-slide="3"></span>
-      </div>
-    </div>
-
-    <!-- Your Exact Original Home Content -->
-    <div class="home-content">
-      <h3>Welcome to our</h3>
-      <h1>Coffee <span>SHOP</span></h1>
-
-      <p>
-        Our <b>CoffeeSHOP</b>, every cup is crafted with passion — rich aromas, bold flavors, and moments of
-        warmth in every sip.
-        More than coffee, we serve comfort and connection.
-      </p>
-
-
-      <a href="#coffees" class="btn">☕ Order Now</a>
-    </div>
-  </section>
   <main>
+
+    <!-- --------------------------Home Section------------------------------ -->
+
+    <section class="home" id="home">
+      <!-- Carousel Background -->
+      <div class="home-carousel">
+        <div class="carousel-slides">
+          <div class="carousel-slide active">
+            <img src="assets/bg 1.jpg" alt="image 1">
+          </div>
+
+          <div class="carousel-slide">
+            <img src="assets/cup image.avif" alt="Coffee Cup avif image">
+          </div>
+
+          <div class="carousel-slide">
+            <img src="assets/restaurent image.avif" alt="restaurent image avif">
+          </div>
+
+          <div class="carousel-slide">
+            <img src="assets/carosal3.jpg" alt="Coffee Art">
+          </div>
+        </div>
+
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+          <span class="indicator active" data-slide="0"></span>
+          <span class="indicator" data-slide="1"></span>
+          <span class="indicator" data-slide="2"></span>
+          <span class="indicator" data-slide="3"></span>
+        </div>
+      </div>
+
+      <!-- Original Home Content -->
+      <div class="home-content">
+        <h3>Welcome to our</h3>
+        <h1>Coffee <span>SHOP</span></h1>
+
+        <p>
+          Our <b>CoffeeSHOP</b>, every cup is crafted with passion — rich aromas, bold flavors, and moments of
+          warmth in every sip.
+          More than coffee, we serve comfort and connection.
+        </p>
+
+
+        <a href="#coffees" class="btn">☕ Order Now</a>
+      </div>
+    </section>
+
 
     <!-- --------------------------About section------------------------------- -->
     <section class="about" id="about">
